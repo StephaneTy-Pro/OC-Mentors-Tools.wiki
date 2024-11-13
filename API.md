@@ -1,12 +1,4 @@
-
-## getMe
-
-```js
-var r = await APIOC.getMe();
-```
-
-Cette fonction permet de renvoyer l'utilisateur actif
-
+---
 <style>
 .tok{
   /* https://libocca.org/#/api/device/buildKernel */
@@ -32,6 +24,18 @@ Cette fonction permet de renvoyer l'utilisateur actif
 }
 
 </style>
+---
+
+
+## getMe
+
+```js
+var r = await APIOC.getMe();
+```
+
+Cette fonction permet de renvoyer l'utilisateur actif
+
+
 
 # Fonctions de l'api APIOC
 
