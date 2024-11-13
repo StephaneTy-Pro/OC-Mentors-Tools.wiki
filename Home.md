@@ -2,4 +2,4 @@ Welcome to the OC-Mentors-Tools wiki!
 
 ## API
 
-[lien](/wiki/API)
+[lien](wiki/API)
